@@ -1,8 +1,8 @@
 {
-  "version": "v2.1.117",
-  "name": "Ryuxy v2.1.117 — Shadow Surge",
-  "notes": "**Codename: Shadow Surge**\n\n### What's New\n- feat: implement episode filtering and update manifest\n- feat: add exact season and targeting to DirectLinks\n- feat: implement local caching and codename rotation",
-  "publishedAt": "2026-12-06T15:49:36Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v2.1.117/Ryuxy-debug.apk",
-  "sizeBytes": 13203984
+  "version": "v2.1.119",
+  "name": "Ryuxy v2.1.119 — Eclipse Odyssey",
+  "notes": "**Codename: Eclipse Odyssey**\n\n### What's New\n- feat: implement episode filtering and update manifest\n- feat: add exact season and targeting to DirectLinks\n- feat: implement local caching and codename rotation\n\n### Improvements & Changes\n- style(AnimeDetailSheet): adjust hero banner height and layout",
+  "publishedAt": "2026-12-06T16:14:30Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v2.1.119/Ryuxy-debug.apk",
+  "sizeBytes": 13203716
 }
