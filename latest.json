@@ -1,8 +1,8 @@
 {
-  "version": "v2.1.127",
-  "name": "Ryuxy v2.1.127 — Abyssal Reverie",
-  "notes": "**Codename: Abyssal Reverie**\n\n### What's New\n- feat: improve cinema metadata and ranking logic\n- feat: expand user profile schema and add viral milestones API\n- feat: add support for book media types\n- feat(ui): refactor astral rank and role styling\n- feat: implement referral system and rank visuals\n- feat: add Spotify auth and TMDB metadata enhancements\n\n### Improvements & Changes\n- style(AnimeDetailSheet): adjust hero banner height and layout",
-  "publishedAt": "2026-12-07T12:10:44Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v2.1.127/Ryuxy-debug.apk",
-  "sizeBytes": 14038067
+  "version": "v2.1.130",
+  "name": "Ryuxy v2.1.130 — Solaris Expanse",
+  "notes": "**Codename: Solaris Expanse**\n\n### What's New\n- feat: add milestone level tracking and music player improvements\n- feat(profile): add banner support to user profiles\n- feat: improve cinema metadata and ranking logic\n- feat: expand user profile schema and add viral milestones API\n- feat: add support for book media types\n- feat(ui): refactor astral rank and role styling\n\n### Improvements & Changes\n- style(AnimeDetailSheet): adjust hero banner height and layout",
+  "publishedAt": "2026-12-07T15:40:04Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v2.1.130/Ryuxy-debug.apk",
+  "sizeBytes": 14054463
 }
