@@ -1,8 +1,8 @@
 {
-  "version": "v2.1.136",
-  "name": "Ryuxy v2.1.136 — Hollow Dominion",
-  "notes": "**Codename: Hollow Dominion**\n\n### What's New\n- feat(friends): implement chat reaction infrastructure\n- feat: enhance media metadata and UI components\n- feat: add milestone level tracking and music player improvements\n- feat(profile): add banner support to user profiles\n- feat: improve cinema metadata and ranking logic\n- feat: expand user profile schema and add viral milestones API\n\n### Improvements & Changes\n- chore: update dependencies and adjust navigation bar layout\n- style(AnimeDetailSheet): adjust hero banner height and layout",
-  "publishedAt": "2026-12-07T17:41:05Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v2.1.136/Ryuxy-debug.apk",
-  "sizeBytes": 14062915
+  "version": "v3.3.3",
+  "name": "Ryuxy v3.3.3 — Seraph Awakening",
+  "notes": "**Codename: Seraph Awakening**\n\n### What's New\n- feat: update version, dependencies, and add new launcher icons\n- feat(ui): overhaul rank crest visuals and animations\n- feat(android): implement DynamicAppIconPlugin\n- feat: expand system features and integration support\n- feat(friends): implement chat reaction infrastructure\n- feat: enhance media metadata and UI components\n\n### Improvements & Changes\n- chore(assets): update crest images\n- build: remove DRAFT_firestore.rules file\n- chore: update dependencies and adjust navigation bar layout\n- style(AnimeDetailSheet): adjust hero banner height and layout\n\n### Bug Fixes\n- fix(android): improve app task persistence and widget navigation\n- fix(android): improve dynamic app icon handling and activity state preservation",
+  "publishedAt": "2026-12-09T13:45:40Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.3/Ryuxy-debug.apk",
+  "sizeBytes": 47894615
 }
