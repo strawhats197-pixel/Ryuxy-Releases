@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.4",
-  "name": "Ryuxy v3.3.4 — Sovereign Vanguard",
-  "notes": "**Codename: Sovereign Vanguard**\n\n### What's New\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n- feat(config): add Spotify preview callback URL configuration\n- feat(ranks): add season reset preview to XP guide modal\n\n### Improvements & Changes\n- refactor(ui): update profile layout and header styling\n- refactor(ui): update rank badge styling and xp sync logic\n\n### Bug Fixes\n- fix(android,CI): improve widget caching, security validation, and dependency check\n- fix(extensions): correct error state in extension action message\n- fix: resolve component memory leaks and improve url safety checks\n- fix(android): harden widget providers and updater security\n- fix(app): improve stability, updates, and companion reactions\n\n### Important Notes\n- feat: enhance security, rate limiting, and workflow reliability",
-  "publishedAt": "2026-12-13T05:08:09Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.4/Ryuxy-debug.apk",
-  "sizeBytes": 129970639,
-  "sha256": "d5aeadabb240bb6d807ada641fde7afc8bec70285774ee3a3a8b94fd7fbad671"
+  "version": "v3.3.5",
+  "name": "Ryuxy v3.3.5 — Monarch Awakening",
+  "notes": "**Codename: Monarch Awakening**\n\n### What's New\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n- feat(config): add Spotify preview callback URL configuration\n\n### Improvements & Changes\n- chore: update PWA icons and web manifest favicon\n- refactor(ui): update profile layout and header styling\n- refactor(ui): update rank badge styling and xp sync logic\n\n### Bug Fixes\n- fix(android,CI): improve widget caching, security validation, and dependency check\n- fix(extensions): correct error state in extension action message\n- fix: resolve component memory leaks and improve url safety checks\n- fix(android): harden widget providers and updater security\n- fix(app): improve stability, updates, and companion reactions\n\n### Important Notes\n- feat: enhance security, rate limiting, and workflow reliability",
+  "publishedAt": "2026-12-13T05:27:21Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.5/Ryuxy-debug.apk",
+  "sizeBytes": 132711205,
+  "sha256": "d46980a26f2ca8ad9042aead516a3906fa3a1702a44cfa3aab84e7b6d7c22074"
 }
