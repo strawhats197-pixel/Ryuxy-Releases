@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.6",
-  "name": "Ryuxy v3.3.6 — Seraph Ascension",
-  "notes": "**Codename: Seraph Ascension**\n\n### What's New\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n- feat(config): add Spotify preview callback URL configuration\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(android,CI): improve widget caching, security validation, and dependency check\n- fix(extensions): correct error state in extension action message\n- fix: resolve component memory leaks and improve url safety checks\n- fix(android): harden widget providers and updater security\n- fix(app): improve stability, updates, and companion reactions",
-  "publishedAt": "2026-12-13T13:45:49Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.6/Ryuxy-debug.apk",
-  "sizeBytes": 80751556,
-  "sha256": "809098d41d2501edd46ae38d8ae3e7eb7ecaf036d6878ae654bcd48923cb9f0d"
+  "version": "v3.3.7",
+  "name": "Ryuxy v3.3.7 — Valkyrie Aegis",
+  "notes": "**Codename: Valkyrie Aegis**\n\n### What's New\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n- feat(config): add Spotify preview callback URL configuration\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(android,CI): improve widget caching, security validation, and dependency check\n- fix(extensions): correct error state in extension action message\n- fix: resolve component memory leaks and improve url safety checks\n- fix(android): harden widget providers and updater security",
+  "publishedAt": "2026-12-13T14:48:09Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.7/Ryuxy-debug.apk",
+  "sizeBytes": 80749992,
+  "sha256": "580ee2638d97e80a0eb32895815ecbf83b4660891580b18c91d5d358f75c4e03"
 }
