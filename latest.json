@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.18",
-  "name": "Ryuxy v3.3.18 — Monarch Ascension",
-  "notes": "**Codename: Monarch Ascension**\n\n### What's New\n- feat: allow monarchs to update user roles and improve role validation\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n\n### Important Notes\n- security: update verification rules for monarch token\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
-  "publishedAt": "2026-12-14T15:46:50Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.18/Ryuxy-debug.apk",
-  "sizeBytes": 96696402,
-  "sha256": "1c2a6b2f2f33d92e005c587421494344c605f6d5308294abc915c56220f7879f"
+  "version": "v3.3.19",
+  "name": "Ryuxy v3.3.19 — Phantom Aegis",
+  "notes": "**Codename: Phantom Aegis**\n\n### What's New\n- feat(media): enhance watchlist mapping and update studio feed categories\n- feat: allow monarchs to update user roles and improve role validation\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n\n### Important Notes\n- security: update verification rules for monarch token\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
+  "publishedAt": "2026-12-14T16:48:09Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.19/Ryuxy-debug.apk",
+  "sizeBytes": 96696246,
+  "sha256": "4d78b023cabf85b6ad8e5e72423bae8c06b3e9b2d2d4ccdc9098d40d7daa8db2"
 }
