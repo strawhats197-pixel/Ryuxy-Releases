@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.9",
-  "name": "Ryuxy v3.3.9 — Mirage Singularity",
-  "notes": "**Codename: Mirage Singularity**\n\n### What's New\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n- fix(android,CI): improve widget caching, security validation, and dependency check",
-  "publishedAt": "2026-12-14T05:22:35Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.9/Ryuxy-debug.apk",
-  "sizeBytes": 121678731,
-  "sha256": "ab6c984939a0b622fd545217ebf593c5c23baf4a43fc84192837b71ce4ec1c6c"
+  "version": "v3.3.10",
+  "name": "Ryuxy v3.3.10 — Arcane Overdrive",
+  "notes": "**Codename: Arcane Overdrive**\n\n### What's New\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n- fix(android,CI): improve widget caching, security validation, and dependency check",
+  "publishedAt": "2026-12-14T06:01:14Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.10/Ryuxy-debug.apk",
+  "sizeBytes": 121685231,
+  "sha256": "c9258144fe96244a1a91e848a075d79b399382f6953425a62e4081011a8c005d"
 }
