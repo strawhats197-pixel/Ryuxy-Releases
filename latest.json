@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.14",
-  "name": "Ryuxy v3.3.14 — Azure Genesis",
-  "notes": "**Codename: Azure Genesis**\n\n### What's New\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n- fix(emblem): refine monarch emblem and avatar energy wave styling",
-  "publishedAt": "2026-12-14T12:36:06Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.14/Ryuxy-debug.apk",
-  "sizeBytes": 96695806,
-  "sha256": "4fb6762aa116cbc49e7dc5815ddc85b13fe72477f917dbc557d7efeb3aefda8e"
+  "version": "v3.3.15",
+  "name": "Ryuxy v3.3.15 — Requiem Surge",
+  "notes": "**Codename: Requiem Surge**\n\n### What's New\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n\n### Important Notes\n- security(firestore): strengthen user profile update rules",
+  "publishedAt": "2026-12-14T13:18:49Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.15/Ryuxy-debug.apk",
+  "sizeBytes": 96695782,
+  "sha256": "57a7ee3148280250f881f2f925ee78d0cf56c28662076b306532db80539ff959"
 }
