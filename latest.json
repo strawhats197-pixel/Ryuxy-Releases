@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.11",
-  "name": "Ryuxy v3.3.11 — Obsidian Pulse",
-  "notes": "**Codename: Obsidian Pulse**\n\n### What's New\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n- fix(android,CI): improve widget caching, security validation, and dependency check",
-  "publishedAt": "2026-12-14T06:33:03Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.11/Ryuxy-debug.apk",
-  "sizeBytes": 121685115,
-  "sha256": "d33ecef71d9bf7b9fb5c7bbfc75628b9f4779b75076f33c2b10fe0562108da4f"
+  "version": "v3.3.12",
+  "name": "Ryuxy v3.3.12 — Abyssal Covenant",
+  "notes": "**Codename: Abyssal Covenant**\n\n### What's New\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(profile): fix overflow and layout issues in profile admin view\n- fix(emblem): refine monarch emblem and avatar energy wave styling",
+  "publishedAt": "2026-12-14T08:42:41Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.12/Ryuxy-debug.apk",
+  "sizeBytes": 96688693,
+  "sha256": "04704ec1f0ca1da6b80a408de0869ee1ce3720c073031b0fea3c9c4e22d7b881"
 }
