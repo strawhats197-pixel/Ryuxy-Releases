@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.16",
-  "name": "Ryuxy v3.3.16 — Hollow Odyssey",
-  "notes": "**Codename: Hollow Odyssey**\n\n### What's New\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n\n### Important Notes\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
-  "publishedAt": "2026-12-14T14:11:09Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.16/Ryuxy-debug.apk",
-  "sizeBytes": 96696094,
-  "sha256": "360120415a1810671fb8004239dc7e4271480715f4faa7831bf9340fbe5d95b5"
+  "version": "v3.3.17",
+  "name": "Ryuxy v3.3.17 — Sovereign Nexus",
+  "notes": "**Codename: Sovereign Nexus**\n\n### What's New\n- feat: allow monarchs to update user roles and improve role validation\n- feat(profile): enhance avatar crop handling and energy wave UI\n- feat(nav): add support for customizable energy wave quality and styles\n- feat(vault): add scope acquisition and profile caching improvements\n- feat(vault): add account migration and update monarch theme styling\n- feat: add mediaCategory property and update dependencies\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n- fix(profile): fix overflow and layout issues in profile admin view\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n\n### Important Notes\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
+  "publishedAt": "2026-12-14T15:16:18Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.17/Ryuxy-debug.apk",
+  "sizeBytes": 96696430,
+  "sha256": "bb54b12da8c48e8eca56c2c2c6b7bac6574f674a1ca61b471471a5d06caacb1f"
 }
