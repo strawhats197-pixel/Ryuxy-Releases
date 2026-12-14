@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.8",
-  "name": "Ryuxy v3.3.8 — Kagura Resonance",
-  "notes": "**Codename: Kagura Resonance**\n\n### What's New\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n- fix(android,CI): improve widget caching, security validation, and dependency check\n- fix(extensions): correct error state in extension action message\n- fix: resolve component memory leaks and improve url safety checks",
-  "publishedAt": "2026-12-13T19:03:32Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.8/Ryuxy-debug.apk",
-  "sizeBytes": 85682861,
-  "sha256": "946e84ba97537e50cfd296f626208bf97de1f71e158e749942631445491bc3c8"
+  "version": "v3.3.9",
+  "name": "Ryuxy v3.3.9 — Mirage Singularity",
+  "notes": "**Codename: Mirage Singularity**\n\n### What's New\n- feat: add mediaCategory property and update dependencies\n- feat: update dependencies and UI assets\n- feat: add custom boot loader and optimize code splitting\n- feat(ui): refine avatar badges, energy waves, and profile modals\n- feat(deps): add ePub and PDF reader dependencies\n- feat: enhance server fetch with undici and strengthen firestore validation rules\n\n### Improvements & Changes\n- build: update package dependencies and workflow\n- refactor: update app widgets, dynamic icons, and dependencies\n- refactor: transition from seasonal ranks to lifetime levels\n- chore: update PWA icons and web manifest favicon\n\n### Bug Fixes\n- fix(emblem): refine monarch emblem and avatar energy wave styling\n- fix(android,CI): improve widget caching, security validation, and dependency check",
+  "publishedAt": "2026-12-14T05:22:35Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.9/Ryuxy-debug.apk",
+  "sizeBytes": 121678731,
+  "sha256": "ab6c984939a0b622fd545217ebf593c5c23baf4a43fc84192837b71ce4ec1c6c"
 }
