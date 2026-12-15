@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.21",
-  "name": "Ryuxy v3.3.21 — Kagura Overdrive",
-  "notes": "**Codename: Kagura Overdrive**\n\n### What's New\n- feat(widget): add custom progress and background drawables\n- feat(ui): add hideBezel and emblemBadgeSize props to CollectorEmblem\n- feat: update monarch wave styling and crest image assets\n- feat(widgets): enhance widget UI and add bitmap corner rounding\n- feat(media): enhance watchlist mapping and update studio feed categories\n- feat: allow monarchs to update user roles and improve role validation\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n\n### Important Notes\n- security: update verification rules for monarch token\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
-  "publishedAt": "2026-12-15T14:52:05Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.21/Ryuxy-debug.apk",
-  "sizeBytes": 101080636,
-  "sha256": "3fa72d9ef8d67b49d06556e93f39ffccb10c73697d0d7232685923ce0abdc4fb"
+  "version": "v3.3.22",
+  "name": "Ryuxy v3.3.22 — Tempest Expanse",
+  "notes": "**Codename: Tempest Expanse**\n\n### What's New\n- feat(theme): update monarch coat wave palette to ruby red\n- feat(widget): add custom progress and background drawables\n- feat(ui): add hideBezel and emblemBadgeSize props to CollectorEmblem\n- feat: update monarch wave styling and crest image assets\n- feat(widgets): enhance widget UI and add bitmap corner rounding\n- feat(media): enhance watchlist mapping and update studio feed categories\n\n### Bug Fixes\n- feat(profile): enhance profile banner options and improve error handling\n\n### Important Notes\n- security: update verification rules for monarch token\n- feat(security): secure user document updates and handle orphaned usernames\n- security(firestore): strengthen user profile update rules",
+  "publishedAt": "2026-12-15T17:12:04Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.22/Ryuxy-debug.apk",
+  "sizeBytes": 101071728,
+  "sha256": "a22f1a72fbb01dac2079e0daca273c6d53836d6076f7e4194c5f87d1c7b9ba8c"
 }
