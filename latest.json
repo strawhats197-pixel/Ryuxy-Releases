@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.24",
-  "name": "Ryuxy v3.3.24 — Luminous Oath",
-  "notes": "**Codename: Luminous Oath**\n\n### What's New\n- feat(share): add native share intent support for text and images\n- feat: add preferred stage support and improve media validation\n- feat(theme): update monarch coat wave palette to ruby red\n- feat(widget): add custom progress and background drawables\n- feat(ui): add hideBezel and emblemBadgeSize props to CollectorEmblem\n- feat: update monarch wave styling and crest image assets\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates\n\n### Important Notes\n- security: update verification rules for monarch token\n- feat(security): secure user document updates and handle orphaned usernames",
-  "publishedAt": "2026-12-19T14:52:11Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.24/Ryuxy-debug.apk",
-  "sizeBytes": 101065444,
-  "sha256": "7a3cc42c6ca2559e33fb31cde048ba40c89b1777abad55bc9d9e3e271c36e7f1"
+  "version": "v3.3.25",
+  "name": "Ryuxy v3.3.25 — Abyssal Frontier",
+  "notes": "**Codename: Abyssal Frontier**\n\n### What's New\n- feat: update UI components and icons for anime details and profile\n- feat(share): add native share intent support for text and images\n- feat: add preferred stage support and improve media validation\n- feat(theme): update monarch coat wave palette to ruby red\n- feat(widget): add custom progress and background drawables\n- feat(ui): add hideBezel and emblemBadgeSize props to CollectorEmblem\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates\n\n### Important Notes\n- security: update verification rules for monarch token",
+  "publishedAt": "2026-12-20T13:41:36Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.25/Ryuxy-debug.apk",
+  "sizeBytes": 101073951,
+  "sha256": "c18524b50e53f2542d71b9a973f349a567d564feca8a9b9af7f98faa9affe0e0"
 }
