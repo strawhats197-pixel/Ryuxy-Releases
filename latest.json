@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.28",
-  "name": "Ryuxy v3.3.28 — Zenith Nexus",
-  "notes": "**Codename: Zenith Nexus**\n\n### What's New\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n- feat: update UI components and icons for anime details and profile\n- feat(share): add native share intent support for text and images\n- feat: add preferred stage support and improve media validation\n- feat(theme): update monarch coat wave palette to ruby red\n\n### Improvements & Changes\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
-  "publishedAt": "2026-12-21T10:35:52Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.28/Ryuxy-debug.apk",
-  "sizeBytes": 101097685,
-  "sha256": "0328b3c95222a9e3937dafad2b34bf43c8765779d1e68f15b5e10f5f196398c3"
+  "version": "v3.3.29",
+  "name": "Ryuxy v3.3.29 — Crimson Ascension",
+  "notes": "**Codename: Crimson Ascension**\n\n### What's New\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n- feat: update UI components and icons for anime details and profile\n- feat(share): add native share intent support for text and images\n- feat: add preferred stage support and improve media validation\n\n### Improvements & Changes\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
+  "publishedAt": "2026-12-21T11:27:20Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.29/Ryuxy-debug.apk",
+  "sizeBytes": 101097973,
+  "sha256": "a16e4e629df56e1fafe528b02f446a21ec9642bf43343d4a9b0c3a388ada5e17"
 }
