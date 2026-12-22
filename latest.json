@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.30",
-  "name": "Ryuxy v3.3.30 — Apex Aegis",
-  "notes": "**Codename: Apex Aegis**\n\n### What's New\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n- feat: update UI components and icons for anime details and profile\n- feat(share): add native share intent support for text and images\n\n### Improvements & Changes\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
-  "publishedAt": "2026-12-21T15:56:06Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.30/Ryuxy-debug.apk",
-  "sizeBytes": 101103376,
-  "sha256": "bb9473231accc7d7ba930997ffe81a9b66671b4cd696244ce7a96e64e07b75a0"
+  "version": "v3.3.31",
+  "name": "Ryuxy v3.3.31 — Monarch Resonance",
+  "notes": "**Codename: Monarch Resonance**\n\n### What's New\n- feat(profile): enhance Ryuxy Wrapped UI and anime detail popover positioning\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n- feat: update UI components and icons for anime details and profile\n\n### Improvements & Changes\n- refactor(public): update app icons and PWA image assets\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
+  "publishedAt": "2026-12-22T12:18:02Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.31/Ryuxy-debug.apk",
+  "sizeBytes": 119549141,
+  "sha256": "dbd2a0534712a421eaee10ca9f042bd604affd634b6bf132c47205e5d52b65a6"
 }
