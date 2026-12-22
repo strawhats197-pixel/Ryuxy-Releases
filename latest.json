@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.31",
-  "name": "Ryuxy v3.3.31 — Monarch Resonance",
-  "notes": "**Codename: Monarch Resonance**\n\n### What's New\n- feat(profile): enhance Ryuxy Wrapped UI and anime detail popover positioning\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n- feat: update UI components and icons for anime details and profile\n\n### Improvements & Changes\n- refactor(public): update app icons and PWA image assets\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
-  "publishedAt": "2026-12-22T12:18:02Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.31/Ryuxy-debug.apk",
-  "sizeBytes": 119549141,
-  "sha256": "dbd2a0534712a421eaee10ca9f042bd604affd634b6bf132c47205e5d52b65a6"
+  "version": "v3.3.32",
+  "name": "Ryuxy v3.3.32 — Phantom Protocol",
+  "notes": "**Codename: Phantom Protocol**\n\n### What's New\n- feat(app): update dynamic app icons and assets\n- feat(profile): enhance Ryuxy Wrapped UI and anime detail popover positioning\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n\n### Improvements & Changes\n- refactor(public): update app icons and PWA image assets\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
+  "publishedAt": "2026-12-22T15:24:41Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.32/Ryuxy-debug.apk",
+  "sizeBytes": 148450694,
+  "sha256": "512e0799e2be96dbc80ae8a3a6d57516f5d1d731954623952d0f490d6ccb42c3"
 }
