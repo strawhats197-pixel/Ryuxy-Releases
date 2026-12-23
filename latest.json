@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.32",
-  "name": "Ryuxy v3.3.32 — Phantom Protocol",
-  "notes": "**Codename: Phantom Protocol**\n\n### What's New\n- feat(app): update dynamic app icons and assets\n- feat(profile): enhance Ryuxy Wrapped UI and anime detail popover positioning\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n\n### Improvements & Changes\n- refactor(public): update app icons and PWA image assets\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
-  "publishedAt": "2026-12-22T15:24:41Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.32/Ryuxy-debug.apk",
-  "sizeBytes": 148450694,
-  "sha256": "512e0799e2be96dbc80ae8a3a6d57516f5d1d731954623952d0f490d6ccb42c3"
+  "version": "v3.3.33",
+  "name": "Ryuxy v3.3.33 — Titan Convergence",
+  "notes": "**Codename: Titan Convergence**\n\n### What's New\n- feat(app): update dynamic app icons and assets\n- feat(profile): enhance Ryuxy Wrapped UI and anime detail popover positioning\n- feat(ui): enhance anime detail sheet and profile views with new layout features\n- feat(profile): enhance public profile filters and audio badges\n- feat: add episode guide metadata, community ratings, and XP balance updates\n- feat: update server dub metadata logic and UI components\n\n### Improvements & Changes\n- refactor: update theme color and assets\n- refactor(public): update app icons and PWA image assets\n- refactor(anime): remove unused cinema discovery tab state\n\n### Bug Fixes\n- feat: add rewatchCount support, offline indicators, and error boundary updates",
+  "publishedAt": "2026-12-23T18:11:26Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.33/Ryuxy-debug.apk",
+  "sizeBytes": 148490884,
+  "sha256": "4a1ad29e35bdc6e21235e0bc99d82162341dfd356436e374617fd6ee2d01a2fb"
 }
