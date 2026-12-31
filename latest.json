@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.34",
-  "name": "Ryuxy v3.3.34 — Vortex Frontier",
-  "notes": "**Codename: Vortex Frontier**\n\n### What's New\n- feat: add admin access controls and ui styling updates\n- feat(ui): add bloom open/close animations and pointer origin tracking for media details\n- feat(app): add liquid glass dock, mandatory update lock, and UI motion enhancements\n- feat(ceremony): introduce Celestial Forge preview stage with swipe navigation\n- feat(ui): update Raphael branding and Seq 7 Awakened crest assets\n- feat(app): update dynamic app icons and assets\n\n### Improvements & Changes\n- refactor: simplify user wave coat resolution and update UI styles\n- chore: update package lock and crest assets\n- chore: update dependency lockfile and assets\n- refactor: optimize UI performance, rating logic, and Raphael prompts\n- refactor: update theme color and assets\n- refactor(public): update app icons and PWA image assets",
-  "publishedAt": "2026-12-27T15:09:15Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.34/Ryuxy-debug.apk",
-  "sizeBytes": 210782293,
-  "sha256": "91f62681afb6a3deec02d7f0789de28f4036980c392b7c3139c8a45137f68067"
+  "version": "v3.3.35",
+  "name": "Ryuxy v3.3.35 — Kagura Synthesis",
+  "notes": "**Codename: Kagura Synthesis**\n\n### What's New\n- Add files via upload\n\n### Improvements & Changes\n- refactor: update build workflow, assets, and updater plugin logic\n- Delete ascendant.png\n- Delete awakened.png\n- Delete beyonder.png\n- Delete conqueror.png\n- Delete eternal.png",
+  "publishedAt": "2026-12-31T05:32:06Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.35/Ryuxy-debug.apk",
+  "sizeBytes": 214298069,
+  "sha256": "edb99a93181b161d3eeeb95b56d7f7997e2c63a59095fa33a522fd926951b2f8"
 }
