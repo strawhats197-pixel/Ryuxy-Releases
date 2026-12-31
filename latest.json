@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.36",
-  "name": "Ryuxy v3.3.36 — Eclipse Bastion",
-  "notes": "**Codename: Eclipse Bastion**\n\n### What's New\n- Add files via upload\n\n### Improvements & Changes\n- refactor: update build workflow, assets, and updater plugin logic\n- Delete ascendant.png\n- Delete awakened.png\n- Delete beyonder.png\n- Delete conqueror.png\n- Delete eternal.png",
-  "publishedAt": "2026-12-31T13:57:18Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.36/Ryuxy-debug.apk",
-  "sizeBytes": 216900353,
-  "sha256": "290c87ebd3f53bcfa4f357d650a8cb70e0d8c44fde7d693d35e9c6a4bc1484e7"
+  "version": "v3.3.37",
+  "name": "Ryuxy v3.3.37 — Tempest Gate",
+  "notes": "**Codename: Tempest Gate**\n\n### What's New\n- feat(ui): update navigation icons, library label, and header glass behavior\n- Add files via upload\n\n### Improvements & Changes\n- refactor: update build workflow, assets, and updater plugin logic\n- Delete ascendant.png\n- Delete awakened.png\n- Delete beyonder.png\n- Delete conqueror.png\n- Delete eternal.png",
+  "publishedAt": "2026-12-31T14:15:47Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.37/Ryuxy-debug.apk",
+  "sizeBytes": 216901969,
+  "sha256": "c27a5d3bf312b955ad53df8d22111419febee200a13d489738d0b18a061c6a82"
 }
