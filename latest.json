@@ -1,9 +1,9 @@
 {
-  "version": "v3.3.35",
-  "name": "Ryuxy v3.3.35 — Kagura Synthesis",
-  "notes": "**Codename: Kagura Synthesis**\n\n### What's New\n- Add files via upload\n\n### Improvements & Changes\n- refactor: update build workflow, assets, and updater plugin logic\n- Delete ascendant.png\n- Delete awakened.png\n- Delete beyonder.png\n- Delete conqueror.png\n- Delete eternal.png",
-  "publishedAt": "2026-12-31T05:32:06Z",
-  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.35/Ryuxy-debug.apk",
-  "sizeBytes": 214298069,
-  "sha256": "edb99a93181b161d3eeeb95b56d7f7997e2c63a59095fa33a522fd926951b2f8"
+  "version": "v3.3.36",
+  "name": "Ryuxy v3.3.36 — Eclipse Bastion",
+  "notes": "**Codename: Eclipse Bastion**\n\n### What's New\n- Add files via upload\n\n### Improvements & Changes\n- refactor: update build workflow, assets, and updater plugin logic\n- Delete ascendant.png\n- Delete awakened.png\n- Delete beyonder.png\n- Delete conqueror.png\n- Delete eternal.png",
+  "publishedAt": "2026-12-31T13:57:18Z",
+  "apkUrl": "https://github.com/strawhats197-pixel/Ryuxy-Releases/releases/download/v3.3.36/Ryuxy-debug.apk",
+  "sizeBytes": 216900353,
+  "sha256": "290c87ebd3f53bcfa4f357d650a8cb70e0d8c44fde7d693d35e9c6a4bc1484e7"
 }
